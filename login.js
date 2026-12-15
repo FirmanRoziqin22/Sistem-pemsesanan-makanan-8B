@@ -61,6 +61,6 @@ document.addEventListener("DOMContentLoaded", () => {
             console.warn("Gagal menyimpan data login:", err);
         }
 
-        window.location.href = "menuutama.html";
+        window.location.href = "index.html";
     });
 });
